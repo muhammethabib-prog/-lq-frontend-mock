@@ -1261,6 +1261,9 @@
 #lqStory .box-entry{ top: -30px; left: calc(50% + 70px); border-color: var(--c-entry); transform: translateX(20px); }
 #lqStory .box-sub{ top: 260px; left: 10%; border-color: var(--c-sub); transform: translateY(20px); }
 #lqStory .box-rel{ top: 260px; right: 10%; border-color: var(--c-rel); transform: translateY(20px); }
+/* Sözlük penceresindeki renkli kutuların global .box-entry kuralı (yeşil çerçeve, nefes alan parıltı,
+   üzerine gelince parlama) bu açıklama kutusuna da uyuyordu; diğer iki kutuyla aynı stile döndürülür. */
+#lqStory .desc-box.box-entry, #lqStory .desc-box.box-entry:hover{ border: 0; border-left: 3px solid var(--c-entry); background: white; box-shadow: 0 8px 20px rgba(0,0,0,0.06); animation: none; z-index: 15; }
 #lqStory /* =========================================
            SECTION 5: INTERFACE LAB
            ========================================= */
